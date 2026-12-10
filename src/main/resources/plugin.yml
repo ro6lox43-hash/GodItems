@@ -1,0 +1,12 @@
+name: GodItems
+version: 1.0
+main: id.godi.GodItems
+api-version: '1.21'
+commands:
+  goditems:
+    description: God items admin command
+    aliases: [gi]
+    usage: /gi <status|give|reset>
+permissions:
+  goditems.admin:
+    default: op
