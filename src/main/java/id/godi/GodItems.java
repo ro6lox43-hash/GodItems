@@ -190,4 +190,4 @@ public class GodItems extends JavaPlugin implements TabExecutor {
         out.removeIf(o -> !o.startsWith(prefix));
         return out;
     }
-          }
+}
