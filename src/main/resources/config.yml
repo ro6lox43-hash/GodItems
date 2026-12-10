@@ -1,0 +1,46 @@
+# Ability cooldowns (seconds)
+cooldowns:
+  spear: 8
+  mace: 10
+
+# Ability damage (hearts x2, so 10 = 5 hearts)
+damage:
+  spear-dash: 9
+  mace-slam: 12
+
+# Crafting recipes. Every row of "shape" must be exactly 3 characters (use a space for an empty slot).
+# Each letter in the shape is a material under "ingredients".
+# God items are unique: once one is crafted nobody can craft it again until an admin runs /gi reset <id>
+recipes:
+  spear:
+    shape: ["BBS", " R ", " R "]
+    ingredients:
+      "B": NETHERITE_BLOCK
+      "S": NETHER_STAR
+      "R": BLAZE_ROD
+  mace:
+    shape: ["BSB", " R ", " R "]
+    ingredients:
+      "B": NETHERITE_BLOCK
+      "S": NETHER_STAR
+      "R": BREEZE_ROD
+  helmet:
+    shape: ["III", "ISI"]
+    ingredients:
+      "I": NETHERITE_INGOT
+      "S": NETHER_STAR
+  chestplate:
+    shape: ["I I", "ISI", "III"]
+    ingredients:
+      "I": NETHERITE_INGOT
+      "S": NETHER_STAR
+  leggings:
+    shape: ["III", "ISI", "I I"]
+    ingredients:
+      "I": NETHERITE_INGOT
+      "S": NETHER_STAR
+  boots:
+    shape: ["I I", "ISI"]
+    ingredients:
+      "I": NETHERITE_INGOT
+      "S": NETHER_STAR
